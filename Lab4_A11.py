@@ -1,6 +1,3 @@
-# AI Tool Used: Claude (Anthropic)
-# Lab 04 - Question A11: K-Means Clustering (AI-generated version)
-
 import pandas as pd
 import numpy as np
 import matplotlib

@@ -1,6 +1,3 @@
-# AI Tool Used: Claude (Anthropic)
-# Lab 04 - Question A10: Histogram of Income (AI-generated version)
-
 import pandas as pd
 import matplotlib
 matplotlib.use('Agg')

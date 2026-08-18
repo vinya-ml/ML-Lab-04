@@ -1,6 +1,3 @@
-# AI Tool Used: Claude (Anthropic)
-# Lab 04 - Question A6: Compare Minkowski with SciPy (AI-generated version)
-
 import pandas as pd
 import numpy as np
 from scipy.spatial.distance import minkowski

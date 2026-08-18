@@ -1,6 +1,3 @@
-# AI Tool Used: Claude (Anthropic)
-# Lab 04 - A2: Unit Tests for all Lab 03 questions
-
 import numpy as np
 import pandas as pd
 import pytest
@@ -18,10 +15,6 @@ from Lab4_A8 import calculate_mean, calculate_variance, calculate_std
 from Lab4_A11 import euclidean_distance, kmeans
 
 
-# ============================================================================
-# Tests for A1: Dataset Analysis
-# ============================================================================
-
 class TestA1DatasetAnalysis:
     def test_study_dataset_returns_dataframe(self):
         result = study_dataset("Lab Session Data (1).xlsx")
@@ -35,10 +28,6 @@ class TestA1DatasetAnalysis:
         data = study_dataset("Lab Session Data (1).xlsx")
         identify_feature_types(data)
 
-
-# ============================================================================
-# Tests for A2/A3: Encoding
-# ============================================================================
 
 class TestA2Encoding:
     def test_label_encode_returns_tuple(self):
@@ -71,10 +60,6 @@ class TestA2Encoding:
         assert result['Color_Blue'].tolist() == [0, 1, 0]
 
 
-# ============================================================================
-# Tests for A4/A5/A6: Minkowski Distance
-# ============================================================================
-
 class TestA4Minkowski:
     def test_manhattan_distance(self):
         p1 = np.array([0, 0])
@@ -98,10 +83,6 @@ class TestA4Minkowski:
         assert minkowski_distance(p1, p2, 2) == 5.0
 
 
-# ============================================================================
-# Tests for A7: Dot Product and Norm
-# ============================================================================
-
 class TestA7DotProductNorm:
     def test_dot_product_basic(self):
         v1 = np.array([1, 2, 3])
@@ -121,10 +102,6 @@ class TestA7DotProductNorm:
         v = np.array([1, 0, 0])
         assert abs(euclidean_norm(v) - 1.0) < 1e-10
 
-
-# ============================================================================
-# Tests for A8/A9: Statistics
-# ============================================================================
 
 class TestA8Statistics:
     def test_calculate_mean(self):
@@ -148,10 +125,6 @@ class TestA8Statistics:
         assert abs(calculate_variance(values) - np.var(values)) < 1e-10
         assert abs(calculate_std(values) - np.std(values)) < 1e-10
 
-
-# ============================================================================
-# Tests for A11: K-Means
-# ============================================================================
 
 class TestA11KMeans:
     def test_euclidean_distance_same_point(self):
@@ -194,10 +167,6 @@ class TestA11KMeans:
             distances = [np.linalg.norm(c - exp) for c in centroids]
             assert min(distances) < 1.5
 
-
-# ============================================================================
-# Tests for Lab 03 Original Implementations
-# ============================================================================
 
 class TestLab03Original:
     def test_lab03_minkowski(self):

@@ -1,6 +1,3 @@
-# AI Tool Used: Claude (Anthropic)
-# Lab 04 - Question A5: Minkowski Distance vs p (AI-generated version)
-
 import pandas as pd
 import numpy as np
 import matplotlib

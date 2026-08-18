@@ -1,6 +1,3 @@
-# AI Tool Used: Claude (Anthropic)
-# Lab 04 - Question A3: Encoding Shape Comparison (AI-generated version)
-
 import pandas as pd
 
 

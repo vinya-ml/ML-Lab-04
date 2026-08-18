@@ -1,6 +1,3 @@
-# AI Tool Used: Claude (Anthropic)
-# Lab 04 - Question A2: Label & One-Hot Encoding (AI-generated version)
-
 import pandas as pd
 
 

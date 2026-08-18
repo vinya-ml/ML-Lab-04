@@ -1,6 +1,3 @@
-# AI Tool Used: Claude (Anthropic)
-# Lab 04 - Question A1: Dataset Analysis (AI-generated version)
-
 import pandas as pd
 
 

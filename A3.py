@@ -1,6 +1,3 @@
-# AI Tool Used: Claude (Anthropic)
-# Lab 04 - A3: Performance Comparison
-
 import numpy as np
 import pandas as pd
 import time
@@ -18,10 +15,6 @@ from Lab4_A7 import dot_product as dot_ai, euclidean_norm as norm_ai
 from Lab4_A8 import calculate_mean as mean_ai, calculate_variance as var_ai, calculate_std as std_ai
 from Lab4_A11 import kmeans as kmeans_ai
 
-
-# ============================================================================
-# Lab 03 Original Implementations
-# ============================================================================
 
 def minkowski_lab03(p1, p2, p):
     return sum(abs(a - b) ** p for a, b in zip(p1, p2)) ** (1 / p)
@@ -64,10 +57,6 @@ def kmeans_lab03(data, k=3, max_iter=100):
     return clusters, centroids
 
 
-# ============================================================================
-# Utilities
-# ============================================================================
-
 def measure_time(func, *args, **kwargs):
     start = time.perf_counter()
     result = func(*args, **kwargs)
@@ -83,10 +72,6 @@ def gen_data(n, features=2, clusters=3):
         data.append(center + np.random.randn(pts, features) * 5)
     return np.vstack(data)
 
-
-# ============================================================================
-# Tests
-# ============================================================================
 
 def test_functional_correctness():
     print("=" * 70)
@@ -208,10 +193,6 @@ def test_kmeans_perf():
 
         print(f"{n:<12} {t_l3:<15.4f} {t_ai:<15.4f} {t_l3/t_ai if t_ai > 0 else 0:<10.2f}x")
 
-
-# ============================================================================
-# Main
-# ============================================================================
 
 if __name__ == "__main__":
     test_functional_correctness()

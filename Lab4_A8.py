@@ -1,6 +1,3 @@
-# AI Tool Used: Claude (Anthropic)
-# Lab 04 - Question A8: Mean, Variance, Std Dev (AI-generated version)
-
 import pandas as pd
 import math
 
